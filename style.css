@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    width: 100%;
+}
+header{
+    justify-content: center;
+    padding: 20px;
+}
+#board{
+    background-color: black;
+    height: 300px;
+    width: 800px; 
+}
