@@ -12,10 +12,16 @@ class Nave{
      
     move(sentido){
         if (sentido == 'a'){
-        this.#xNave--;
+            this.#xNave -= 5.67;
         }
         if (sentido == 'd'){
-        this.#xNave++;
+            this.#xNave += 5.67;
+        }
+        if (sentido == 'w'){
+            this.#yNave -= 5.67;
+        }
+        if (sentido == 's'){
+            this.#yNave += 5.67;
         }
     }
     

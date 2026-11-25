@@ -24,4 +24,11 @@ function draw() {
     if (keyIsDown('d') || keyIsDown(RIGHT_ARROW)) {
         player.move('d');
     }
+    if (keyIsDown('w') || keyIsDown(UP_ARROW)) {
+        player.move('w');
+    }
+    if (keyIsDown('s') || keyIsDown(DOWN_ARROW)) {
+        player.move('s');
+    }
+    inimigo.andar();
 }
