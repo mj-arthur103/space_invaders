@@ -28,14 +28,14 @@ class Nave{
     getPosX(){
         return this.#xNave; 
     }
-    setPosX(){
+    setPosX(x){
         this.#xNave = x;
     }
     
     getPosY(){
         return this.#yNave;
     } 
-    setPosY(){
+    setPosY(y){
         this.#yNave = y;
     }
 }
