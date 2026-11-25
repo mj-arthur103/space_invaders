@@ -7,7 +7,7 @@ class Nave{
         this.imagem = imagem; // imagem já carregada com loadImage()
     }
     show(){
-        image(this.imagem, this.#xNave, this.#yNave, 40, 40);
+        image(this.imagem, this.#xNave, this.#yNave, 100, 100);
     }
      
     move(sentido){
