@@ -1,11 +1,35 @@
 class Nave{
-    constructor(x,y,cor){
-        this.xNave = x;
-        this.yNave = y;
-        this.cor = cor;
+    #xNave;
+    #yNave;
+    constructor(x, y, imagem){
+        this.#xNave = x;
+        this.#yNave = y;
+        this.imagem = imagem; // imagem já carregada com loadImage()
     }
     show(){
-        fill(this.cor);
-        square(this.xNave, this.yNave,20);
+        image(this.imagem, this.#xNave, this.#yNave, 40, 40);
+    }
+     
+    move(sentido){
+        if (sentido == 'a'){
+        this.#xNave--;
+        }
+        if (sentido == 'd'){
+        this.#xNave++;
+        }
+    }
+    
+    getPosX(){
+        return this.#xNave; 
+    }
+    setPosX(){
+        this.#xNave = x;
+    }
+    
+    getPosY(){
+        return this.#yNave;
+    } 
+    setPosY(){
+        this.#yNave = y;
     }
 }

@@ -9,6 +9,7 @@ header{
 }
 #board{
     background-image: url('imagens/space.jpg');
-    height: 400px;
     width: 800px;
+    height: 400px;
+
 }
