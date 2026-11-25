@@ -19,6 +19,9 @@ class Inimigo{
             this.#velocidade = -this.#velocidade;
             this.#yInimigo += 20;
         }
+        if (this.#yInimigo > 1700 || this.#yInimigo < 0){
+            
+        }
     }
 
     getPosX(){
