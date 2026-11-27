@@ -1,30 +1,30 @@
 class Bala {
-    #x;
-    #y;
+    #xTiro;
+    #yTiro;
 
     constructor(x, y){
-        this.#x = x;
-        this.#y = y;
+        this.#xTiro = x;
+        this.#yTiro = y;
     }
     show(){
         fill("white");
-        circle(this.#x, this.#y, 5);
+        circle(this.#xTiro, this.#yTiro, 5);
     }
     automove(speed){
-        this.#x = this.#x - speed;
+        this.#yTiro = this.#yTiro - speed; // Diminui o y: a bala sobe
     }
 
     getPosX(){
-        return this.#x;
+        return this.#xTiro;
     }
     setPosX(x){
-        this.#x = x;
+        this.#xTiro = x;
     }
 
     getPosY(){
-        return this.#y;
+        return this.#yTiro;
     }
     setPosY(y){
-        this.#y = y;
+        this.#yTiro = y;
     }
 }

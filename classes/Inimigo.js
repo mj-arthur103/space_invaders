@@ -3,12 +3,18 @@ class Inimigo{
     #yInimigo;
     #imagem;
     #velocidade;
+    #xInicial;  // Posição para onde o inimigo volta
+    #yInicial;
+    #yLimite;   // Até onde o inimigo desce antes de voltar
 
-    constructor(x, y, imagem){
+    constructor(x, y, imagem, yLimite = 600){
         this.#xInimigo = x;
         this.#yInimigo = y;
         this.#imagem = imagem;
         this.#velocidade = 5;
+        this.#xInicial = x;
+        this.#yInicial = y;
+        this.#yLimite = yLimite;
     }
     show(){
         image(this.#imagem, this.#xInimigo, this.#yInimigo, 100, 100);
@@ -19,9 +25,22 @@ class Inimigo{
             this.#velocidade = -this.#velocidade;
             this.#yInimigo += 20;
         }
-        if (this.#yInimigo > 1700 || this.#yInimigo < 0){
-            
+        // Chegou no limite: volta pra posição inicial
+        if (this.#yInimigo > this.#yLimite){
+            this.voltarAoInicio();
         }
+    }
+    voltarAoInicio(){
+        this.#xInimigo = this.#xInicial;
+        this.#yInimigo = this.#yInicial;
+        this.#velocidade = Math.abs(this.#velocidade); // Volta andando pra direita, como no começo
+    }
+
+    getYLimite(){
+        return this.#yLimite;
+    }
+    setYLimite(yLimite){
+        this.#yLimite = yLimite;
     }
 
     getPosX(){

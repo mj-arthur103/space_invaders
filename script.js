@@ -31,4 +31,12 @@ function draw() {
         player.move('s');
     }
     inimigo.andar();
+
+    if (key == ' ') { // Barra de espaço
+        player.atirar();
+    }
+
+    player.atualizarBalas(); // A nave move e desenha as próprias balas
 }
+
+
